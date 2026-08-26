@@ -3,9 +3,9 @@ Automated 3D U-Net structural interpretation and fault-tracking pipeline for dee
 
 # Bay of Bengal Subsurface ML (`bay-of-bengal-seismic-ml`)
 
-[![License: MIT](https://shields.io)](https://opensource.org)
-[![Python 3.10+](https://shields.io)](https://python.org)
-[![SDG Alignment](https://shields.io)](https://un.org)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
+[![SDG Alignment](https://img.shields.io/badge/SDG-Aligned-green.svg)](https://sdgs.un.org/goals)
 
 An end-to-end, production-ready machine learning pipeline for automated structural interpretation, fault tracking, and direct hydrocarbon indicator (DHI) classification in complex deepwater turbidite systems. 
 
